@@ -7,6 +7,8 @@ created: 2026-11-25
 description: "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
 tags:
   - "clippings"
+  - "devops-practice"
+  - "privacy"
 ---
 An open-source runtime that helps operators protect running Linux systems without needing to wait for the patch or restarts
 

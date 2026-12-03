@@ -7,6 +7,8 @@ created: 2026-11-30
 description: "Semrush is the leading platform to grow and measure brand visibility across AI search, SEO, PPC, social, and more."
 tags:
   - "clippings"
+  - "saas-products"
+  - "scraping-data"
 ---
 ## Get found in search and AI answers.
 

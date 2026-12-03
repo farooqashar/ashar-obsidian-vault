@@ -8,6 +8,8 @@ created: 2026-11-24
 description: "An open Urdu OCR model paired with an open language model matched 90% of the words on hand-checked textbook pages, against 93% for a frontier model, at about one eightieth of the cost."
 tags:
   - "clippings"
+  - "essays"
+  - "llm-providers"
 ---
 Evaluation report
 

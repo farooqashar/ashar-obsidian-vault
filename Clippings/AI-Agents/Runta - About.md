@@ -8,6 +8,8 @@ created: 2026-11-27
 description: "Runta is the execution layer for AI agents: persistent runtimes, protected secrets, and control. Meet the team from Cloudflare and Kong."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "startups"
 ---
 ## Who is building it
 

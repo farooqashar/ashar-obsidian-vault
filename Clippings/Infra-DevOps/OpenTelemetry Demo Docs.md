@@ -7,6 +7,8 @@ created: 2026-11-24
 description: "Welcome to the OpenTelemetry Demo documentation, which covers how to install and run the demo, and some scenarios you can use to view OpenTelemetry in action.Running the Demo Want to deploy the demo and see it in action? Start here.Docker Kubernetes Language Feature Reference Want to understand how a particular language’s instrumentation works? Start here.Language Automatic Instrumentation Instrumentation Libraries Manual Instrumentation .NET Accounting Service Cart Service Cart Service C++ Currency Service Elixir Flagd-UI Service Go Checkout Service, Product Catalog Service Checkout Service, Product Catalog Service Java Ad Service Ad Service JavaScript Payment Service Payment Service TypeScript Frontend, React Native App Frontend Kotlin Fraud Detection Service PHP Quote Service Quote Service Python Recommendation Service, Agent Service, Chatbot Service, MCP Service Recommendation Service Ruby Email Service Email Service Rust Shipping Service Shipping Service Service Documentation Specific information about how OpenTelemetry is deployed in each service can be found here:"
 tags:
   - "clippings"
+  - "observability"
+  - "containers"
 ---
 Welcome to the [OpenTelemetry Demo](https://opentelemetry.io/ecosystem/demo/) documentation, which covers how to install and run the demo, and some scenarios you can use to view OpenTelemetry in action.
 

@@ -7,6 +7,8 @@ created: 2026-11-27
 description: "Static web publishing from the command line. One command puts a directory on a global network with HTTPS, at a surge.sh domain or your own. Free custom domains and certificates."
 tags:
   - "clippings"
+  - "personal-sites"
+  - "devops-practice"
 ---
 ## Publish to the web in one command.
 

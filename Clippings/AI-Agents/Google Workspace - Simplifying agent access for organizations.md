@@ -7,6 +7,8 @@ created: 2026-11-25
 description:
 tags:
   - "clippings"
+  - "agent-infra"
+  - "saas-products"
 ---
 [arrow\_back Back](https://workspaceupdates.googleblog.com/)
 

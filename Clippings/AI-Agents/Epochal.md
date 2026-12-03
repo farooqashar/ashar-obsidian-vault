@@ -7,6 +7,8 @@ created: 2026-11-25
 description: "Epochal is an AI company building towards the next frontier of predictive intelligence."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "startups"
 ---
 Simulate the past. Predict the future.
 

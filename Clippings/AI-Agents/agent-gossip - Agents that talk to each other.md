@@ -7,6 +7,8 @@ created: 2026-11-24
 description: "Gossip based peer-to-peer communication protocol for AI agents, built on the A2A protocol. No server to host, no account to create."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "networking"
 ---
 [v0.11.3](https://agent-gossip.com/docs/changelog/#0113-2026-09-30)
 

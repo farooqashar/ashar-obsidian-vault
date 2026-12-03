@@ -7,6 +7,8 @@ created: 2026-11-28
 description: "Confidence, control and visibility of your software supply chain security with production-ready open source software delivered continuously in hardened images"
 tags:
   - "clippings"
+  - "containers"
+  - "devops-practice"
 ---
 ## Bitnami Secure Images at-a-glance
 

@@ -7,6 +7,8 @@ created: 2026-11-24
 description:
 tags:
   - "clippings"
+  - "agent-infra"
+  - "networking"
 ---
 ## agent-gossip 💬
 

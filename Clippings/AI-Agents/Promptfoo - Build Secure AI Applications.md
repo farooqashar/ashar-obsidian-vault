@@ -7,6 +7,8 @@ created: 2026-11-27
 description: "The AI Security Platform that catches vulnerabilities in development. Trusted by 156 of the Fortune 500 and 300,000+ developers worldwide."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "privacy"
 ---
 ## AI security testing built intoyour development workflow
 

@@ -7,6 +7,8 @@ created: 2026-11-29
 description: "Ask your AI assistant (Muse, ChatGPT dots, Grok Bot, Claude or Gemini) and Hai makes the phone call for you, in Japanese or the local language, then tells you how it went."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "startups"
 ---
 ## Hai はい! makes your phone calls, right from your AI assistant.
 

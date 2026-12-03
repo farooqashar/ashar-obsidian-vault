@@ -8,6 +8,8 @@ created: 2026-11-24
 description: "Free SSL certificates issued instantly online, supporting ACME clients, SSL monitoring, quick validation and automated SSL renewal via ZeroSSL Bot or REST API."
 tags:
   - "clippings"
+  - "networking"
+  - "privacy"
 ---
 ##### Create Free SSL Certificate
 

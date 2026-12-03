@@ -8,6 +8,7 @@ created: 2026-11-28
 description: "Rclone syncs your files to cloud storage: Google Drive, S3, Swift, Dropbox, Google Cloud Storage, Azure, Box and many more."
 tags:
   - "clippings"
+  - "devops-practice"
 ---
 - [About rclone](#about)
 - [What can rclone do for you?](#what)

@@ -7,6 +7,8 @@ created: 2026-11-28
 description: "Welcome to Jaeger’s documentation! Below, you’ll find information for beginners and experienced Jaeger users. If you cannot find what you are looking for, or have an issue not covered here, we’d love to hear from you.About Jaeger is a distributed tracing platform released as open source by Uber Technologies in 2016 and donated to the Cloud Native Computing Foundation (CNCF), where it became one of the first graduated projects.With Jaeger you can:"
 tags:
   - "clippings"
+  - "observability"
+  - "devops-practice"
 ---
 ---
 

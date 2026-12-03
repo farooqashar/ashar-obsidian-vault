@@ -7,6 +7,8 @@ created: 2026-11-25
 description: "We just published a deep dive on how we keep AI coding costs under control at Uber, even as usage keeps climbing.Since February, weekly active employees across all functions on our agentic offerings grew 7x, and weekly agent requests grew 9.4x. Over that same stretch, total spend has relatively stabilized.We broke total spend into an equation: users, sessions per user, turns per session, requests per turn, tokens per request, price per token, and treated each term as something we could measure and shrink on its own.A few examples: benchmark-driven model selection instead of a single fixed default, prompt-cache lifetimes matched to how long engineers actually pause mid-session, MCP tools resolved through a CLI instead of preloaded into every session's context, and a session dashboard that automatically flags more than a dozen categories of wasted spend."
 tags:
   - "clippings"
+  - "essays"
+  - "coding-agents"
 ---
 ![Uday Kiran Medisetty](https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=40/height=40/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy83YzBmMTEzNC05YjQ1LTQxZDAtYTc0NC1lZDQ5N2E2OWZiNGEuanBlZw==)
 

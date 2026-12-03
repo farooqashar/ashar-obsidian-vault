@@ -7,6 +7,7 @@ created: 2026-11-25
 description: "The Lost Boys is the killer new musical based on the 1987 Warner Bros. film. Now playing on Broadway at the Palace Theatre. Directed by Tony Award winner Michael Arden and featuring music and lyrics by The Rescues."
 tags:
   - "clippings"
+  - "nyc"
 ---
 ★★★★  
 “Thrilling. A world we’ve never seen onstage before.”

@@ -7,6 +7,7 @@ created: 2026-11-25
 description: "ThankView by EverTrue is the video fundraising software solution for nonprofits looking to engage donors and create meaningful supporter relationships at scale."
 tags:
   - "clippings"
+  - "saas-products"
 ---
 ## Video fundraising software for hyper-personal donor outreach
 

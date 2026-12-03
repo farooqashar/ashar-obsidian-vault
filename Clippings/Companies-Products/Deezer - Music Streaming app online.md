@@ -7,6 +7,7 @@ created: 2026-11-25
 description: "Try Deezer at 0USD! 120+ million tracks & podcasts in high resolution audio quality, ad-free, offline unlimited music and playlists. Plans from $11.99/month."
 tags:
   - "clippings"
+  - "saas-products"
 ---
 ## Live the music with Deezer
 
