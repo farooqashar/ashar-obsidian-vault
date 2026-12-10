@@ -7,6 +7,8 @@ created: 2026-12-04
 description: "Paperclip AI is open source on GitHub (MIT). Manage a team of AI agents to run your business, with org charts, budgets, governance and goals in one deployment."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "saas-products"
 ---
 What people are saying
 

@@ -8,6 +8,8 @@ created: 2026-12-07
 description: "The cloud for AI agents: managed hosting for any agent. Deploy it, one per customer, on its own isolated computer with channels, models and security handled, for $1 a month per agent. Virtual machines, Linux and Windows desktops and Android phones when it needs more."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "containers"
 ---
 Companies building on Maritime
 

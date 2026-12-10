@@ -7,6 +7,8 @@ created: 2026-12-07
 description:
 tags:
   - "clippings"
+  - "containers"
+  - "agent-infra"
 ---
 Memory-safe, lightweight Linux-compatible userspace kernel to safely sandbox agents at high density without virtual machine overhead.
 

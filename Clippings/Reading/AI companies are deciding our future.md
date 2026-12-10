@@ -7,6 +7,8 @@ created: 2026-12-03
 description: "AI companies are deciding on our future. See what you’re being signed up for."
 tags:
   - "clippings"
+  - "essays"
+  - "llm-providers"
 ---
 Here’s what they’ve signed you up for:
 

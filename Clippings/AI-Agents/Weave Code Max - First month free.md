@@ -7,6 +7,8 @@ created: 2026-12-03
 description: "Try Weave Code Max for $0 in your first month with $50 in usage, then continue for $10/month."
 tags:
   - "clippings"
+  - "llm-providers"
+  - "coding-agents"
 ---
 ## $0 for yourfirst month
 

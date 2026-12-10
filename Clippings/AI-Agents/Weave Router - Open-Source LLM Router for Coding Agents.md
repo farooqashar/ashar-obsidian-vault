@@ -7,6 +7,8 @@ created: 2026-12-03
 description: "Weave Router is an open-source LLM router for Claude Code, Codex, and other coding agents. It routes each request to the cheapest model that clears your quality bar."
 tags:
   - "clippings"
+  - "llm-providers"
+  - "coding-agents"
 ---
 ## Trained on 10× the sessions of 1.0.
 

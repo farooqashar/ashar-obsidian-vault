@@ -8,6 +8,8 @@ created: 2026-12-07
 description: "Persistent Linux VMs for AI agents with SSH, Docker, and fast fork. Billed per second, free when stopped. 7-day free trial, then from $20/mo."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "containers"
 ---
 ## Full VMs in the cloud
 

@@ -7,6 +7,8 @@ created: 2026-12-04
 description: "Develop, validate, deploy and monitor iOS, Android, and web apps from one codebase. Expo gives your team and its agents the infrastructure to ship apps to production."
 tags:
   - "clippings"
+  - "web-frameworks"
+  - "devops-practice"
 ---
 ## Agentic mobile infrastructure
 
