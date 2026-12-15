@@ -8,6 +8,8 @@ created: 2026-12-13
 description: "Vayo is a personal travel agent built for trips, not tasks, that organizes everything you've booked, learns how you travel, and never stops working for you."
 tags:
   - "clippings"
+  - "saas-products"
+  - "startups"
 ---
 ## Ideas based on how you travel
 

@@ -8,6 +8,7 @@ created: 2026-12-09
 description: "Single-player AIs in a multiplayer world"
 tags:
   - "clippings"
+  - "essays"
 ---
 I keep hearing the same story when I speak to executives at companies that have aggressively adopted AI, whether at a giant manufacturer in the Midwest, a software firm in California, a consultancy in Europe, or a bank on the East Coast. Inside almost every company, a few teams of two or three people have quietly become ten to a hundred times more productive with AI than they were even a year ago. They are quickly completing projects that teams of dozens have spent months working on, stepping on the toes of legal, marketing, engineering, and sales with equal disregard.
 

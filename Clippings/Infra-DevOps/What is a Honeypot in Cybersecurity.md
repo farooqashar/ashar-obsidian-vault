@@ -8,6 +8,8 @@ created: 2026-12-09
 description: "A honeypot is a cybersecurity mechanism that leverages a manufactured attack target to lure cybercriminals away from real targets. Learn more!"
 tags:
   - "clippings"
+  - "networking"
+  - "privacy"
 ---
 Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today [Read blog](https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/)
 

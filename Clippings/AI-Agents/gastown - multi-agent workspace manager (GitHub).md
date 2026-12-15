@@ -7,6 +7,8 @@ created: 2026-12-09
 description:
 tags:
   - "clippings"
+  - "agent-infra"
+  - "coding-agents"
 ---
 ## Gas Town
 

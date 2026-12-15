@@ -7,6 +7,8 @@ created: 2026-12-08
 description: "A study of 3.1 quadrillion tokens"
 tags:
   - "clippings"
+  - "essays"
+  - "llm-providers"
 ---
 ## State of AI, 2026
 

@@ -8,6 +8,8 @@ created: 2026-12-09
 description: "Exploring Pi, OpenCode, Hermes, and OpenClaw."
 tags:
   - "clippings"
+  - "essays"
+  - "coding-agents"
 ---
 ##### Translations - French
 

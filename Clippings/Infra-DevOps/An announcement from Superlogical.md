@@ -7,6 +7,8 @@ created: 2026-12-09
 description: "Building the multiplexer for all work."
 tags:
   - "clippings"
+  - "devops-practice"
+  - "coding-agents"
 ---
 ![](https://www.superlogical.com/rex/hero-live/wallpaper-smooth-dark.webp) ![](https://www.superlogical.com/Icon.webp)
 

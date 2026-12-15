@@ -8,6 +8,7 @@ created: 2026-12-13
 description: "EVA-UI is a set of 42 accessible React components inspired by Neon Genesis Evangelion: 3D topographic map, connectors, hex fields, countdowns, system maps, charts and alarms, in Original, Modern and Mono themes."
 tags:
   - "clippings"
+  - "web-frameworks"
 ---
 42 accessible React components for alarms, telemetry and control rooms, in three themes. Copy them in and make them yours. MIT licensed.
 

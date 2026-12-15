@@ -7,6 +7,8 @@ created: 2026-12-09
 description: "Discovery Loop is building AI systems that automate the experimental loops of science and engineering. Continuous Exploration."
 tags:
   - "clippings"
+  - "saas-products"
+  - "startups"
 ---
 ## Scientific discovery is bottlenecked.
 

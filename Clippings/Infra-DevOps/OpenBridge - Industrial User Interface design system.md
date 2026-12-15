@@ -7,6 +7,7 @@ created: 2026-12-13
 description: "OpenBridge offers an open-source, modular design system for safe, scalable maritime and industrial interfaces, built through research and community collaboration."
 tags:
   - "clippings"
+  - "web-frameworks"
 ---
 ![](https://images.squarespace-cdn.com/content/v1/6849ac014efe446e56d1407f/d9b01dc8-a698-427a-8828-dab14a5844b4/openbridge-1.jpg?format=2500w)
 

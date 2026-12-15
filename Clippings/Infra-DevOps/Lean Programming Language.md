@@ -7,6 +7,7 @@ created: 2026-12-09
 description: "Lean is an open-source programming language and proof assistant that enables correct, maintainable, and formally verified code."
 tags:
   - "clippings"
+  - "devops-practice"
 ---
 ## Lean in Action
 

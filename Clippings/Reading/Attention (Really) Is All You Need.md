@@ -7,6 +7,7 @@ created: 2026-12-13
 description: "Focused human attention is the most powerful force in the world, and it is at an all-time low. On telescreens, soma, scholē, and what an economy built around attention would look like."
 tags:
   - "clippings"
+  - "essays"
 ---
 Focused human attention is the most powerful force in the world. It is also at an all-time low.
 
