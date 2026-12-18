@@ -8,3 +8,9 @@
 
 # Ignore Smart Environment folder
 .smart-env
+
+# OS / editor / Python junk
+Thumbs.db
+.idea/
+__pycache__/
+*.pyc
