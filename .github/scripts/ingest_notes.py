@@ -37,7 +37,7 @@ EMBED_MODEL = "voyage-4"
 
 # Folders and files that aren't notes.
 SKIP_DIRS = {".git", ".github", ".obsidian", ".smart-env", ".trash", "_cleanup"}
-SKIP_FILES = {"Welcome.md"}
+SKIP_FILES = {"Welcome.md", "README.md"}
 
 # Chunk size in characters (~4 chars per token). Big enough to keep a section's
 # context together, small enough that a search hit points at the relevant part.
