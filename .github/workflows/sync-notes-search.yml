@@ -14,7 +14,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "**.md"
+      - "Clippings/**"
       - ".github/scripts/ingest_notes.py"
       - ".github/workflows/sync-notes-search.yml"
   workflow_dispatch:
