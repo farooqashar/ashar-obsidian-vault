@@ -1,5 +1,8 @@
 """Sync the vault's notes into MongoDB Atlas so they can be searched by meaning.
 
+Only notes under the folders in INCLUDE_DIRS (Clippings/) are indexed; every
+other note in the vault stays out of the index.
+
 Each note is split into chunks (one per heading section, merged or split to a
 sensible size) and stored in the `notes` collection of the `vault` database:
 
@@ -35,8 +38,9 @@ COLLECTION = os.environ.get("NOTES_COLLECTION", "notes")
 INDEX_NAME = "notes_vector"
 EMBED_MODEL = "voyage-4"
 
-# Folders and files that aren't notes.
-SKIP_DIRS = {".git", ".github", ".obsidian", ".smart-env", ".trash", "_cleanup"}
+# Only these top-level folders are indexed. The index is searchable from outside
+# the vault, so anything else (root notes, journals, new folders) stays private.
+INCLUDE_DIRS = {"Clippings"}
 SKIP_FILES = {"Welcome.md", "README.md"}
 
 # Chunk size in characters (~4 chars per token). Big enough to keep a section's
@@ -133,7 +137,7 @@ def chunk_note(rel_path: str, raw: str) -> list[dict]:
     p = Path(rel_path)
     title = meta.get("title") or p.stem
     parts = p.parts
-    folder = parts[1] if len(parts) > 2 and parts[0] == "Clippings" else (parts[0] if len(parts) > 1 else "")
+    folder = parts[1] if len(parts) > 2 else parts[0]
     tags = meta.get("tags") if isinstance(meta.get("tags"), list) else ([meta["tags"]] if meta.get("tags") else [])
     description = meta.get("description") or ""
 
@@ -175,11 +179,18 @@ def chunk_note(rel_path: str, raw: str) -> list[dict]:
 
 def collect(root: Path) -> list[dict]:
     chunks: list[dict] = []
-    for f in sorted(root.rglob("*.md")):
-        rel = f.relative_to(root)
-        if rel.parts[0] in SKIP_DIRS or rel.name in SKIP_FILES or any(p.startswith(".") for p in rel.parts):
+    for name in sorted(INCLUDE_DIRS):
+        base = root / name
+        if base.is_symlink() or not base.is_dir():
             continue
-        chunks.extend(chunk_note(rel.as_posix(), f.read_text(encoding="utf-8", errors="replace")))
+        base_real = base.resolve()
+        for f in sorted(base.rglob("*.md")):
+            rel = f.relative_to(root)
+            if rel.name in SKIP_FILES or any(p.startswith(".") for p in rel.parts):
+                continue
+            if not f.resolve().is_relative_to(base_real):  # symlink pointing outside the folder
+                continue
+            chunks.extend(chunk_note(rel.as_posix(), f.read_text(encoding="utf-8", errors="replace")))
     return chunks
 
 
