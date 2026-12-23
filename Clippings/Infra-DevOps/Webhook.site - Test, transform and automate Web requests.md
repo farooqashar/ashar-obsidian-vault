@@ -7,6 +7,8 @@ created: 2026-12-18
 description: "Instantly generate a free, unique URL and email address to test, inspect, and automate (with a visual workflow editor and scripts) incoming HTTP requests and emails"
 tags:
   - "clippings"
+  - "devops-practice"
+  - "networking"
 ---
 ## Webhook.site: test, inspect and automate webhooks, HTTP requests and emails
 

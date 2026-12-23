@@ -7,6 +7,8 @@ created: 2026-12-15
 description: "Clinical intelligence for employer health plans. Founded in 2025 by Santosh Vallabhaneni and Tarun Vallabhaneni, Rovi Health has 10 employees based in New York City. Rovi Health is hiring for 3 roles in engineering."
 tags:
   - "clippings"
+  - "startups"
+  - "saas-products"
 ---
 ![](https://bookface-images.s3.amazonaws.com/small_logos/a4aaf08376fbaceb069d9260ccfba1cf7812c154.png)
 

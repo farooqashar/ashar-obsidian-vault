@@ -8,6 +8,7 @@ created: 2026-12-16
 description: "Education is hurtling toward an existential crisis."
 tags:
   - "clippings"
+  - "essays"
 ---
 I dropped out of college in 2022, just a few weeks after OpenAI released ChatGPT to the world. Last year, I asked my former classmates what artificial intelligence had changed in education since then.
 

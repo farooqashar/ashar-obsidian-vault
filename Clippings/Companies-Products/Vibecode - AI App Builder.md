@@ -7,6 +7,8 @@ created: 2026-12-16
 description: "Turn your idea into a real app with Vibecode's AI app builder. Describe what you want, watch it build live, and publish to the App Store. Start for $0."
 tags:
   - "clippings"
+  - "saas-products"
+  - "coding-agents"
 ---
 ## Build mobile and web apps with AI.
 

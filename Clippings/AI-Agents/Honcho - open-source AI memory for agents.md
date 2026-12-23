@@ -8,6 +8,8 @@ created: 2026-12-20
 description: "Honcho is open-source AI memory for agents. It remembers every user across sessions and tools, from Claude Code to your own agent. Every new account starts with $5 in free credits."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "saas-products"
 ---
 ## Honcho: AI memory for agents that reasons
 

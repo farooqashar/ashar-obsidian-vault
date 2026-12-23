@@ -7,6 +7,8 @@ created: 2026-12-16
 description: "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond."
 tags:
   - "clippings"
+  - "essays"
+  - "agent-infra"
 ---
 Claude is doing more and more of the work at Anthropic. It is accelerating our AI research and development (R&D), as we’ve [written](https://www.anthropic.com/institute/recursive-self-improvement) [about](https://www.anthropic.com/institute/measuring-pace-of-ai-development) [before](https://www.anthropic.com/news/risk-report-updates), as well as our product development, early forays into scientific research, and much else. In each of these domains, we’re working with *agent teams*: many instances of Claude that carry out tasks largely by coordinating among themselves. In this post, we describe in more detail how important these teams are at Anthropic, and what it’s like to work with them. In particular, we find that scaling up agent teams offers a predictable way of improving AI capabilities, which we measure with a “team scaling factor.” We also see early evidence that these teams could have promising implications for scientific research and discovery much more widely.
 

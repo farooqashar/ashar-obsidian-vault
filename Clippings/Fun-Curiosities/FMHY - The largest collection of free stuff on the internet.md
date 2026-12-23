@@ -7,6 +7,7 @@ created: 2026-12-21
 description: "The largest collection of free stuff on the internet!"
 tags:
   - "clippings"
+  - "fun"
 ---
 [Skip to content](#VPContent)
 

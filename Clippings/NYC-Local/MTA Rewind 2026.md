@@ -7,6 +7,8 @@ created: 2026-12-15
 description: "See what your year on the subway looked like, using real data."
 tags:
   - "clippings"
+  - "nyc"
+  - "fun"
 ---
 ## Distance
 

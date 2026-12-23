@@ -8,6 +8,7 @@ created: 2026-12-15
 description: "Seon Woo Lee (Sunny Lee, 이선우) is an AI engineer and full-stack builder in New York who takes products from zero to one and builds them for the person on the other side of the screen."
 tags:
   - "clippings"
+  - "personal-sites"
 ---
 ## Seon Woo (Sunny) Lee (이선우): Thoughtful software, down to the details.
 

@@ -7,6 +7,7 @@ created: 2026-12-17
 description: "Meet Ivy, your personal creative assistant. Ivy works with you in your creative tools. Download Ivy for Mac."
 tags:
   - "clippings"
+  - "saas-products"
 ---
 ![](https://flora.ai/marketing/ivy/ivy-mark-c9decdac.svg)
 

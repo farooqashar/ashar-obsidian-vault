@@ -7,6 +7,7 @@ created: 2026-12-21
 description: "Kobo is an AI-conscious, general-purpose programming language for .NET. Explore its consistent syntax, expressive constructs, and getting-started guide."
 tags:
   - "clippings"
+  - "devops-practice"
 ---
 ```
 01 module Example/Greetings

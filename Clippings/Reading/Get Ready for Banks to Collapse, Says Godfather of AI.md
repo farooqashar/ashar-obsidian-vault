@@ -8,6 +8,8 @@ created: 2026-12-16
 description: "Vaunted Canadian AI researcher Geoffrey Hinton warns that world banks could soon face unprecedented cyber risks from malicious AI systems."
 tags:
   - "clippings"
+  - "essays"
+  - "privacy"
 ---
 ![The Godfather of AI' Geoffrey Hinton, speaks at 'Can we control AI?' panel during day two of Collision 2024 in Toronto, Ontario](https://futurism.com/wp-content/uploads/2026/12/banks-collapse-godfather-ai.jpg?quality=85&w=2048)
 

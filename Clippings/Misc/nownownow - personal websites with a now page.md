@@ -8,6 +8,7 @@ created: 2026-12-19
 description: "nownownow.com: personal websites with a /now page"
 tags:
   - "clippings"
+  - "personal-sites"
 ---
 ## see people in...
 

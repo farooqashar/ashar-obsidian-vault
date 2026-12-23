@@ -8,6 +8,8 @@ created: 2026-12-16
 description: "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session."
 tags:
   - "clippings"
+  - "coding-agents"
+  - "privacy"
 ---
 In a report last week, Air Security detailed [a new self-replicating computer virus](https://www.air.security/blog-posts/ai-hulud) it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading. So far, the virus’ reach is limited to 385 repositories across 50 accounts (a small footprint, by cybersecurity standards), but its tactics are novel enough that it could be a sign of things to come.
 

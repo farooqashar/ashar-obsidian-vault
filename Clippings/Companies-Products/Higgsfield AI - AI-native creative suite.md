@@ -8,6 +8,7 @@ created: 2026-12-15
 description: "Create images, videos, and voice content with Higgsfield AI from text prompts or references. Edit and upscale media, automate creative workflows with its AI agent, and generate content on web and mobile."
 tags:
   - "clippings"
+  - "saas-products"
 ---
 Sale ends in
 

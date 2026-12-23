@@ -7,6 +7,8 @@ created: 2026-12-17
 description: "Oasis HQ is a workspace where people and AI teammates work together with shared context, memory, policies, and approvals."
 tags:
   - "clippings"
+  - "agent-infra"
+  - "saas-products"
 ---
 ## See how Oasis teammates take a job from start to finish.
 

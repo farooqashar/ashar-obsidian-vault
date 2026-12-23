@@ -7,6 +7,8 @@ created: 2026-12-17
 description: "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage."
 tags:
   - "clippings"
+  - "containers"
+  - "agent-infra"
 ---
 ***The models your agents need, right where they already work***
 

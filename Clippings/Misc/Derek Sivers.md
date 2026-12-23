@@ -8,6 +8,8 @@ created: 2026-12-20
 description: "Derek Sivers official site. Thoughts on philosophy, culture, self-improvement. Author of Useful Not True, How to Live, Hell Yeah or No, Anything You Want."
 tags:
   - "clippings"
+  - "personal-sites"
+  - "essays"
 ---
 *(Everything here is 100% me, [no AI](https://sive.rs/ai).)*
 
