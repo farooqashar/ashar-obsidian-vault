@@ -7,6 +7,8 @@ created: 2026-12-25
 description: "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents."
 tags:
   - "clippings"
+  - "scraping-data"
+  - "agent-infra"
 ---
 On Business or Enterprise plans, your admin may need to allow MCP plugins first.
 

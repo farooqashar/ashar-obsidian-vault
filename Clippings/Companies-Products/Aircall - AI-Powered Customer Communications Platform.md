@@ -7,6 +7,7 @@ created: 2026-12-27
 description: "AI-powered customer communications platform to unify channels, automate tasks, & provide insights. Integrate with CRM & helpdesk. 250+ integrations like Hubspot, Salesforce."
 tags:
   - "clippings"
+  - "saas-products"
 ---
 ![](https://a.storyblok.com/f/157376/1500x737/81dfab4a39/bgtagline-fades.png/m/)
 

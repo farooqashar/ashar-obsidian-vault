@@ -8,6 +8,7 @@ created: 2026-12-22
 description: "UI effect libraries and on-device ML models, ready to use with your agents: animated borders, thinking indicators, voice visualizers, liquid metal, magnet tracking and more, for React, SwiftUI and React Native."
 tags:
   - "clippings"
+  - "web-frameworks"
 ---
 Used by designers and engineers at companies like
 

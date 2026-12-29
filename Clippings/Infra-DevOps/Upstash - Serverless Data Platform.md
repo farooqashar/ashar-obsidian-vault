@@ -7,6 +7,8 @@ created: 2026-12-24
 description: "Serverless Redis, Vector and Search databases with low latency and pay-as-you-go pricing. Upstash is the data platform for modern and AI applications — create a Redis database in seconds."
 tags:
   - "clippings"
+  - "databases"
+  - "saas-products"
 ---
 ## Serverless Data Platform
 

@@ -7,6 +7,8 @@ created: 2026-12-23
 description: "New York transit, made better."
 tags:
   - "clippings"
+  - "nyc"
+  - "fun"
 ---
 Tap a train to ride along with it, or search for an address to get there by subway.
 
